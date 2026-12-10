@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shawn Vincent C. Blanquera — student IT portfolio showcasing coursework, projects, and technical skills.">
+  <title>Shawn Blanquera | IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Shawn Blanquera home"><span class="brand-mark">SB</span><span>shawn<span class="muted">.dev</span></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> STUDENT PORTFOLIO <span class="eyebrow-line"></span> 2026</p>
+          <h1>Hi, I'm <span class="gradient-text">Shawn Vincent</span><br>Blanquera<span class="accent">.</span></h1>
+          <h2>IT Student <span class="slash">/</span> Aspiring Web Developer</h2>
+          <p class="hero-description">I’m an IT student building my skills in web development, programming, and database systems. This portfolio documents my learning journey and selected academic projects.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+            <a class="button button-quiet" href="#contact">Get in touch <span>↗</span></a>
+          </div>
+          <div class="hero-socials">
+            <!-- Replace the placeholder URLs with your real profile links. -->
+            <a href="https://github.com/Sharklie21" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/shawn-vincent-blanquera-294825454 " target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="assets/Resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-label="Decorative portfolio graphic">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <div class="code-card">
+            <div class="code-top"><span></span><span></span><span></span><small>hello-world.js</small></div>
+            <div class="code-content">
+              <p><i>01</i> <b class="pink">const</b> <b class="cyan">developer</b> = {</p>
+              <p><i>02</i> &nbsp;name: <b class="green">'Shawn'</b>,</p>
+              <p><i>03</i> &nbsp;focus: <b class="green">'Learning'</b>,</p>
+              <p><i>04</i> &nbsp;curiosity: <b class="orange">Infinity</b>,</p>
+              <p><i>05</i> };</p>
+              <p class="code-gap"><i>06</i> </p>
+              <p><i>07</i> <b class="pink">while</b> (learning) {</p>
+              <p><i>08</i> &nbsp;buildSomething();</p>
+              <p><i>09</i> }</p>
+              <div class="code-cursor"></div>
+            </div>
+          </div>
+          <div class="floating-chip chip-top">{" "} <span>✳</span> Curious mind</div>
+          <div class="floating-chip chip-bottom"><span class="status-dot"></span> Always learning</div>
+          <div class="hero-index">01 <span>/</span> 05</div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">who I am.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-intro reveal"><p class="large-copy">I’m interested in how technology can turn ideas into useful, practical solutions.</p><p>As a student, I’m developing a foundation in programming, web technologies, and information systems. I enjoy learning by building projects, solving problems, and improving my work through practice.</p><p>This website is my e-portfolio: a place to present selected school work, skills I’m developing, and milestones in my IT journey.</p></div>
+          <div class="about-facts reveal">
+            <div class="fact"><span class="fact-label">NAME</span><strong>Shawn Vincent C. Blanquera</strong></div>
+            <div class="fact"><span class="fact-label">CURRENT ROLE</span><strong>IT Student</strong></div>
+            <div class="fact"><span class="fact-label">AREAS OF INTEREST</span><strong>Web Development · Databases · Software Design</strong></div>
+            <div class="fact"><span class="fact-label">APPROACH</span><strong>Learn · Build · Improve</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading section-heading-row reveal"><div><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects & <span class="gradient-text">coursework.</span></h2></div><p class="section-note">A selection of academic exercises and projects I’ve worked on. Details should be updated to match my actual contribution.</p></div>
+        <div class="filter-row reveal" role="group" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="all">All work <span>03</span></button>
+          <button class="filter-button" data-filter="web">Web / Database</button>
+          <button class="filter-button" data-filter="programming">Programming</button>
+          <button class="filter-button" data-filter="network">Networking</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-visual visual-hotel"><div class="visual-window"><div class="visual-bar"><span></span><span></span><span></span></div><div class="hotel-layout"><div class="hotel-nav">PARADISE <b>HOTEL</b></div><div class="hotel-title">Find your<br><em>escape.</em></div><div class="hotel-lines"></div><div class="hotel-button"></div></div></div><span class="visual-tag">01 / WEB APP</span></div>
+            <div class="project-body"><div class="project-meta"><span>WEB DEVELOPMENT</span><span>ACADEMIC PROJECT</span></div><h3>Hotel Reservation System</h3><p class="project-problem"><b>Problem:</b> A hotel needs a convenient way for guests to view rooms and submit reservations online.</p><p><b>Approach:</b> A reservation website concept with room listings, booking forms, and a database-backed API.</p><div class="tag-list"><span>React</span><span>JavaScript</span><span>Express</span><span>MySQL</span></div><div class="project-footer"><span class="role-note">Role: Student developer / team contribution — edit to specify your work</span><a href="mailto:YOUR_EMAIL@example.com?subject=Hotel%20Reservation%20System">Ask about project ↗</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="programming">
+            <div class="project-visual visual-pizza"><div class="pizza-art"><div class="pizza-circle"><span>✦</span><span>●</span><span>✦</span><span>●</span><span>✦</span></div><div class="pizza-label">PIZZA<br><b>ORDERING</b></div></div><span class="visual-tag">02 / SYSTEM DESIGN</span></div>
+            <div class="project-body"><div class="project-meta"><span>SOFTWARE DESIGN</span><span>ACADEMIC EXERCISE</span></div><h3>Pizza Ordering System</h3><p class="project-problem"><b>Problem:</b> Customers and staff need a clear process for selecting pizzas and handling orders.</p><p><b>Approach:</b> A use-case model describing customer ordering, payment, order processing, and delivery updates.</p><div class="tag-list"><span>UML</span><span>Use Case Diagram</span><span>System Analysis</span></div><div class="project-footer"><span class="role-note">Role: Student — use-case modeling</span><a href="mailto:YOUR_EMAIL@example.com?subject=Pizza%20Ordering%20System">Ask about project ↗</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="network">
+            <div class="project-visual visual-network"><div class="network-map"><div class="node node-router">ROUTER</div><div class="node node-switch">SWITCH</div><div class="node node-pc">PC 01</div><div class="node node-server">SERVER</div><div class="node node-pc2">PC 02</div><div class="wire w1"></div><div class="wire w2"></div><div class="wire w3"></div><div class="wire w4"></div></div><span class="visual-tag">03 / NETWORKING</span></div>
+            <div class="project-body"><div class="project-meta"><span>NETWORKING</span><span>ACADEMIC EXERCISE</span></div><h3>Small Office Network Design</h3><p class="project-problem"><b>Problem:</b> A small organization needs a basic layout connecting departments and shared resources.</p><p><b>Approach:</b> A network diagram showing internet access, routing, switching, workstations, and a shared server.</p><div class="tag-list"><span>Networking</span><span>Topology</span><span>Documentation</span></div><div class="project-footer"><span class="role-note">Role: Student — network diagram and documentation</span><a href="mailto:YOUR_EMAIL@example.com?subject=Network%20Design">Ask about project ↗</a></div></div>
+          </article>
+        </div>
+        <p class="integrity-note"><span>ⓘ</span> These entries are starter summaries based on coursework. Replace them with your own screenshots, exact tools, role, results, and working project/source links. Do not claim features you did not build.</p>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading reveal"><p class="eyebrow">03 / TOOLKIT</p><h2>Skills I'm <span class="gradient-text">building.</span></h2><p class="section-note">A learning-focused overview. Keep only the technologies you can explain and demonstrate.</p></div>
+        <div class="skills-grid">
+          <div class="skill-panel reveal"><div class="skill-icon">⌘</div><h3>Languages</h3><p>Programming foundations and web scripting.</p><div class="skill-items"><span>Java</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div></div>
+          <div class="skill-panel reveal"><div class="skill-icon">◈</div><h3>Frameworks & Tools</h3><p>Tools used while developing and testing projects.</p><div class="skill-items"><span>React</span><span>Node.js</span><span>Express</span><span>VS Code</span><span>Git</span></div></div>
+          <div class="skill-panel reveal"><div class="skill-icon">▤</div><h3>Databases</h3><p>Relational database concepts and queries.</p><div class="skill-items"><span>MySQL</span><span>MySQL Workbench</span><span>SQL</span></div></div>
+          <div class="skill-panel reveal"><div class="skill-icon">⌁</div><h3>IT Foundations</h3><p>Core concepts from coursework and lab activities.</p><div class="skill-items"><span>Networking</span><span>UML</span><span>System Analysis</span><span>Documentation</span></div></div>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-heading reveal"><p class="eyebrow">04 / LEARNING JOURNEY</p><h2>Experience & <span class="gradient-text">credentials.</span></h2></div>
+        <div class="timeline">
+          <div class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">ACADEMIC PROJECT</div><div><h3>Hotel Reservation System</h3><p>Worked on a school project involving a web interface, booking workflow, API connection, and MySQL database concepts. Add your exact responsibilities and project dates.</p></div></div>
+          <div class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">COURSEWORK</div><div><h3>Programming & System Design</h3><p>Practiced object-oriented programming, prototype/clone concepts, and use-case modeling through classroom exercises.</p></div></div>
+          <div class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">COURSEWORK</div><div><h3>Networking & IT Security</h3><p>Studied network models, network diagrams, security policies, social engineering, and basic defensive practices.</p></div></div>
+        </div>
+        <div class="credential-callout reveal"><div><span class="eyebrow">CERTIFICATIONS & EVENTS</span><h3>Add your certificates, workshops, internships, or hackathons here.</h3><p>Only list credentials you have actually earned or events you have attended.</p></div><a class="text-link" href="#contact">Contact me ↗</a></div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-card reveal"><div class="contact-left"><p class="eyebrow">05 / CONTACT</p><h2>Let's connect<span class="accent">.</span></h2><p>Have a question about my work or want to connect? Send me an email.</p><a class="button button-primary" id="email-link" href="mailto:vshawn@gmail.com">Email me <span>↗</span></a></div><div class="contact-right"><span class="contact-orb">✳</span><span class="contact-caption">OPEN TO LEARNING<br>AND COLLABORATION</span><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">SB</span><span>shawn<span class="muted">.dev</span></span></a><p>Designed & built by Shawn Vincent C. Blanquera</p><a href="#home">BACK TO TOP ↑</a><span class="copyright">© <span id="year"></span></span></footer>
+  </div>
+</body>
+</html>
