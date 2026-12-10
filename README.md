@@ -1,2 +1,0 @@
-# eportfolio
-Personal eportfolio repository
